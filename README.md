@@ -1,5 +1,7 @@
 # family-document-vault
 
+[![ci](https://github.com/andrew-myers-collab/family-document-vault/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/family-document-vault/actions/workflows/ci.yml)
+
 > **WARNING**
 > - **There is no recovery if you lose the passphrase.** No reset, no back door, no "forgot passphrase". Write it on paper and keep the paper apart from the vault.
 > - This tool is an aid, not a security audit. It makes no compliance claim and no claim to resist any named attacker.
