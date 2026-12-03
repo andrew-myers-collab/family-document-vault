@@ -1,0 +1,18 @@
+# Vaults and demo output never belong in the repository
+*.vault/
+demo_out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
