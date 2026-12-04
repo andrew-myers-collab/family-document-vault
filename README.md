@@ -174,3 +174,7 @@ python -m unittest discover -s tests -t .
 - No GUI, no OCR, no cloud sync, no sharing between users, no key files.
 
 All data is synthetic. "Pat Sample", "Acme Demo Bank", "Acme Demo Mutual", and every `DEMO-` number are made up.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
